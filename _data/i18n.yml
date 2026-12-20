@@ -1,5 +1,5 @@
 ja:
-  nav: [["ホーム","/"],["実験","/experiments/"],["記事","/articles/"],["プロフィール","/about/"],["業績","/publications/"]]
+  nav: [["⌂ ホーム","/"],["◉ 実験","/experiments/"],["✎ 記事","/articles/"],["☺ プロフィール","/about/"],["★ 業績","/publications/"]]
   switch: English
   read: 記事を読む
   latest: 新しい記事
@@ -7,7 +7,7 @@ ja:
   footer: 気になったことを試して記録する個人の研究
   contact: 連絡はXのDMへ
 en:
-  nav: [["Home","/en/"],["Experiments","/en/experiments/"],["Articles","/en/articles/"],["About","/en/about/"],["Publications","/en/publications/"]]
+  nav: [["⌂ Home","/en/"],["◉ Experiments","/en/experiments/"],["✎ Articles","/en/articles/"],["☺ About","/en/about/"],["★ Publications","/en/publications/"]]
   switch: 日本語
   read: Read
   latest: Latest posts
