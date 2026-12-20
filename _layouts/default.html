@@ -14,7 +14,7 @@
 {% unless alt %}{% assign alt = site.posts | where: "ref", page.ref | where: "lang", other | first %}{% endunless %}
 <header class="top">
   <a class="logo" onclick="sessionStorage.setItem('sp-replay',1)" href="{{ t.nav[0][1] | relative_url }}">cog<span>project</span></a>
-  <nav>{% for n in t.nav %}<a href="{{ n[1] | relative_url }}"{% if page.url == n[1] %} class="on"{% endif %}>{{ n[0] }}</a>{% endfor %}
+  <button class="burger" aria-label="Menu" onclick="document.body.classList.toggle('menu-open')">☰</button><nav>{% for n in t.nav %}<a href="{{ n[1] | relative_url }}"{% if page.url == n[1] %} class="on"{% endif %}>{{ n[0] }}</a>{% endfor %}
   {% if alt %}<a class="lang" href="{{ alt.url | relative_url }}">{{ t.switch }}</a>{% else %}<a class="lang" href="{% if other == 'en' %}{{ '/en/' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}">{{ t.switch }}</a>{% endif %}</nav>
 </header>
 <main>{{ content }}</main>

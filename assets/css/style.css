@@ -57,3 +57,10 @@ body{background:linear-gradient(135deg,#fdf2f7,#eef6ff 55%,#e9fbf5)}
  main{max-width:900px}
 }
 @media(max-width:899px){.top{position:sticky}}
+.burger{display:none;border:0;background:transparent;font-size:1.5rem;color:var(--b);cursor:pointer;align-self:flex-start}
+@media(max-width:899px){
+ .top{flex-direction:row;align-items:center}
+ .burger{display:block}
+ .top nav{display:none;width:100%}
+ body.menu-open .top nav{display:flex}
+}
