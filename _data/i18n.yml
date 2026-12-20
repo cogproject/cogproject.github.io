@@ -5,6 +5,7 @@ ja:
   latest: 新しい記事
   more: すべての記事
   footer: 気になったことを試して記録する個人の研究
+  contact: 連絡はXのDMへ
 en:
   nav: [["Home","/en/"],["Experiments","/en/experiments/"],["Articles","/en/articles/"],["Slides & Tools","/en/tools/"],["About","/en/about/"]]
   switch: 日本語
@@ -12,3 +13,4 @@ en:
   latest: Latest posts
   more: All posts
   footer: A personal lab for trying things out
+  contact: Contact via X DM

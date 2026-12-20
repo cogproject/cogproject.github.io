@@ -18,6 +18,6 @@
   {% if alt %}<a class="lang" href="{{ alt.url | relative_url }}">{{ t.switch }}</a>{% else %}<a class="lang" href="{% if other == 'en' %}{{ '/en/' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}">{{ t.switch }}</a>{% endif %}</nav>
 </header>
 <main>{{ content }}</main>
-<footer>{% include wave.html %}<p>© {{ site.time | date: "%Y" }} cogproject — {{ t.footer }}</p></footer>
+<footer>{% include wave.html %}<p class="flinks"><a href="https://www.youtube.com/@kazu-cogproject">YouTube</a><a href="https://cogproject.jp/">cogproject.jp</a><a href="https://github.com/cogproject">GitHub</a><a href="https://x.com/kazu5075t">X</a><span>{{ t.contact }}</span></p><p>© {{ site.time | date: "%Y" }} cogproject — {{ t.footer }}</p></footer>
 </body>
 </html>

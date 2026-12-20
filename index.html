@@ -8,8 +8,8 @@ permalink: /
 <h2>最近の実験</h2>
 <div class="cards">
 <div class="card"><span class="tag">連載</span><h3>井戸端会議</h3><p>3つの音声AIに同じお題で5分おしゃべりしてもらい、波形付きの動画にしています。</p><a href="https://cogproject.jp/category/idobata/">バックナンバー →</a></div>
-<div class="card"><span class="tag">測定</span><h3>相槌と間合い</h3><p>合成音声に対して、各AIがどのくらいの間で相槌を打つかを測りました。</p><a href="{{ '/experiments/' | relative_url }}">くわしく →</a></div>
-<div class="card"><span class="tag">試作</span><h3>複数話者の分離</h3><p>重なった会話から、誰がいつ話したかを取り出す試みです。</p><a href="{{ '/experiments/' | relative_url }}">くわしく →</a></div>
+<div class="card"><span class="tag">測定</span><h3>相槌と間合い</h3><p>合成音声に対して、各AIがどのくらいの間で相槌を打つかを測りました。</p><a href="{{ '/experiments/' | relative_url }}#backchannel">くわしく →</a></div>
+<div class="card"><span class="tag">試作</span><h3>複数話者の分離</h3><p>重なった会話から、誰がいつ話したかを取り出す試みです。</p><a href="{{ '/experiments/' | relative_url }}#separation">くわしく →</a></div>
 </div>
 <h2>{{ site.data.i18n.ja.latest }}</h2>
 <ul class="list">{% assign ps = site.posts | where: "lang", "ja" %}{% for p in ps limit:5 %}<li><span class="date">{{ p.date | date: "%Y-%m-%d" }}</span><a href="{{ p.url | relative_url }}">{{ p.title }}</a></li>{% endfor %}</ul>
