@@ -11,3 +11,4 @@ defaults:
     values: {lang: en}
   - scope: {path: "", type: posts}
     values: {layout: post}
+timezone: Asia/Tokyo
