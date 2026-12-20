@@ -1,0 +1,13 @@
+title: cogproject
+description: 気になったことを試して記録する個人の研究 / A personal lab for trying things out
+url: https://cogproject.github.io
+markdown: kramdown
+permalink: /:year/:month/:day/:title/
+exclude: [README.md, Gemfile, Gemfile.lock, vendor]
+defaults:
+  - scope: {path: ""}
+    values: {layout: default, lang: ja}
+  - scope: {path: "en"}
+    values: {lang: en}
+  - scope: {path: "", type: posts}
+    values: {layout: post}

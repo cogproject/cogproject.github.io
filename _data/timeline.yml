@@ -1,0 +1,37 @@
+# プロフィールの年表（新しい順）。url は cogproject.jp の記事
+- date: 2026-12
+  ja: 井戸端会議を開始。3つの全二重音声AIに5分おしゃべりしてもらう連載（第1回〜第3回・番外編）
+  en: Started "Idobata Kaigi", a series where three full-duplex voice AIs chat for five minutes
+  url: https://cogproject.jp/category/idobata/
+- date: 2026-12
+  ja: 全二重の音声AI3つに相槌と割り込みを試し、「よい聞き手」かを測定
+  en: Measured backchannels and interruptions of three full-duplex voice AIs
+  url: https://cogproject.jp/?p=813
+- date: 2026-12
+  ja: AIと一緒に歌う duet-d・hanauta を試作（替え歌、ハモリ、口を動かすアバター）
+  en: Prototyped duet-d and hanauta, apps for singing together with AI
+  url: https://cogproject.jp/?p=798
+- date: 2026-11
+  ja: 国産の全二重音声AI「Haru」を公開当日から実機で検証（4B・122B）
+  en: Tested the full-duplex voice AI "Haru" (4B and 122B) from its release day
+  url: https://cogproject.jp/?p=696
+- date: 2026-10
+  ja: 日本語の全二重音声対話モデル LLM-jp-Moshi を、手元の Mac とクラウドの GPU で検証
+  en: Ran the Japanese full-duplex model LLM-jp-Moshi on a Mac and on a cloud GPU
+  url: https://cogproject.jp/?p=678
+- date: 2026-09
+  ja: OpenAI の全二重音声 gpt-live を実装し、1分あたりの原価を実測
+  en: Implemented OpenAI's full-duplex gpt-live and measured its real cost per minute
+  url: https://cogproject.jp/?p=592
+- date: 2026-09
+  ja: 2002年に小学校のPCで行った認知実験を振り返る研究記録
+  en: Looked back on a 2002 cognitive experiment run on elementary-school PCs
+  url: https://cogproject.jp/?p=617
+- date: 2026-07
+  ja: 「聞きながら話す」音声AIの登場を受けて、全二重の音声AIを追いかけ始める
+  en: Began following full-duplex voice AI after "listen-while-talking" models appeared
+  url: https://cogproject.jp/?p=485
+- date: 2026-03
+  ja: cogproject.jp で AI の論文レビューや解説を書き始める
+  en: Began writing AI paper reviews and explainers on cogproject.jp
+  url: https://cogproject.jp/?p=348

@@ -1,0 +1,3 @@
+<ol class="timeline">{% for t in site.data.timeline %}
+<li><span class="tl-date">{{ t.date }}</span><a href="{{ t.url }}">{{ t[page.lang] }}</a></li>{% endfor %}
+</ol>

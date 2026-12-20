@@ -1,0 +1,4 @@
+{%- comment -%} 使い方: {% include youtube.html id="動画ID" title="説明" %}  縦長(ショート)は vertical=true {%- endcomment -%}
+<div class="yt{% if include.vertical %} yt-v{% endif %}">
+<iframe src="https://www.youtube-nocookie.com/embed/{{ include.id }}?rel=0" title="{{ include.title | default: 'YouTube video' }}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>

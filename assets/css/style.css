@@ -1,0 +1,40 @@
+:root{--ink:#1f3340;--sub:#5b7180;--bg:#f7fcfd;--card:#fff;--a:#2bb3c0;--b:#4f8ff7;--c:#5fd3a5;--line:#dcecf0}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Hiragino Sans","Noto Sans JP",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.8}
+a{color:var(--b);text-decoration:none}a:hover{text-decoration:underline}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.5rem 1rem;padding:1rem 5vw;background:#fffc;backdrop-filter:blur(6px);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.logo{font-weight:800;font-size:1.3rem;color:var(--ink)}.logo span{background:linear-gradient(90deg,var(--a),var(--b));-webkit-background-clip:text;color:transparent}
+nav{display:flex;flex-wrap:wrap;gap:.2rem 1rem;font-size:.95rem}nav a{color:var(--sub)}nav a.on{color:var(--ink);font-weight:700}
+nav .lang{border:1px solid var(--a);border-radius:99px;padding:0 .7rem;color:var(--a)}
+main{max-width:960px;margin:0 auto;padding:2rem 5vw 3rem}
+.hero{text-align:center;padding:2rem 0 1rem}.hero h1{font-size:clamp(1.8rem,5vw,2.8rem);margin:.5rem 0}.hero p{color:var(--sub)}
+.wave{width:100%;height:110px;display:block}
+.wave rect{transform-origin:center;transform-box:fill-box;animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{50%{transform:scaleY(.45)}}
+@media (prefers-reduced-motion:reduce){.wave rect{animation:none}}
+h2{font-size:1.3rem;border-left:5px solid var(--a);padding-left:.6rem;margin-top:2.5rem}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.2rem;box-shadow:0 2px 10px #2bb3c014}
+.card h3{margin:.2rem 0 .4rem;font-size:1.1rem}.card p{margin:.3rem 0;color:var(--sub);font-size:.95rem}
+.tag{display:inline-block;font-size:.75rem;background:#e3f6f4;color:#1c8a86;border-radius:99px;padding:0 .6rem}
+.list{list-style:none;padding:0}.list li{padding:.6rem 0;border-bottom:1px solid var(--line)}.list .date{color:var(--sub);font-size:.85rem;margin-right:.8rem}
+.post h1{line-height:1.4}.post .date{color:var(--sub);margin:0}
+footer{text-align:center;color:var(--sub);font-size:.85rem;padding-bottom:1.5rem}footer .wave{height:50px;opacity:.5}
+#splash{position:fixed;inset:0;z-index:50;background:radial-gradient(circle at 50% 50%,#ffffff 0%,#eaf8f8 60%,#dcefff 100%);cursor:pointer;transition:opacity .8s,transform .8s}
+#splash canvas{position:absolute;inset:0;width:100%;height:100%}
+#splash .sp-logo{position:absolute;left:0;right:0;top:calc(50% + 14vh);text-align:center;font-weight:800;font-size:clamp(2rem,7vw,3.6rem);color:var(--ink);opacity:0;transform:translateY(12px);transition:opacity .8s,transform .8s}
+#splash .sp-logo span{background:linear-gradient(90deg,var(--a),var(--b),var(--c));-webkit-background-clip:text;color:transparent}
+#splash .sp-logo small{display:block;font-size:.9rem;font-weight:500;color:var(--sub);letter-spacing:.1em;margin-top:.3rem}
+#splash.show .sp-logo{opacity:1;transform:none}
+#splash.out{opacity:0;transform:scale(1.04);pointer-events:none}
+/* グラデーション文字の「j」の下が切れないよう、塗る範囲を下に広げる */
+.logo span,#splash .sp-logo span{display:inline-block;line-height:1.25;padding-bottom:.15em;margin-bottom:-.15em}
+.yt{position:relative;aspect-ratio:16/9;margin:1.5rem 0;border-radius:14px;overflow:hidden;box-shadow:0 4px 18px #2bb3c022;background:#e3f6f4}
+.yt-v{aspect-ratio:9/16;max-width:360px;margin-inline:auto}
+.yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.timeline{list-style:none;padding:0 0 0 1.2rem;border-left:3px solid var(--line);margin:1rem 0}
+.timeline li{position:relative;padding:.35rem 0 .35rem .6rem}
+.timeline li::before{content:"";position:absolute;left:-1.62rem;top:.95rem;width:.7rem;height:.7rem;border-radius:50%;background:linear-gradient(135deg,var(--a),var(--b))}
+.tl-date{display:inline-block;min-width:5.5em;color:var(--sub);font-size:.85rem;font-variant-numeric:tabular-nums}
+.links{display:flex;flex-wrap:wrap;gap:.6rem;list-style:none;padding:0}
+.links a{display:inline-block;border:1px solid var(--line);background:#fff;border-radius:99px;padding:.2rem .9rem}

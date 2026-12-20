@@ -1,0 +1,16 @@
+---
+ref: home
+permalink: /en/
+---
+<section class="hero">{% include wave.html %}
+<h1>Try it, shake it, see.</h1>
+<p>cogproject is a personal research practice: trying out whatever sparks curiosity and keeping a record. The current focus is conversation with voice AI.</p></section>
+<h2>Recent experiments</h2>
+<div class="cards">
+<div class="card"><span class="tag">Series</span><h3>Idobata Kaigi (Chit-chat)</h3><p>Three voice AIs chat for five minutes on the same topic, published as waveform videos.</p><a href="https://cogproject.jp/category/idobata/">Episodes (Japanese) →</a></div>
+<div class="card"><span class="tag">Measurement</span><h3>Backchannels and timing</h3><p>How quickly does each AI give short responses like “uh-huh” to a synthetic voice?</p><a href="{{ '/en/experiments/' | relative_url }}">Details →</a></div>
+<div class="card"><span class="tag">Prototype</span><h3>Separating speakers</h3><p>Recovering who spoke when from overlapping conversation.</p><a href="{{ '/en/experiments/' | relative_url }}">Details →</a></div>
+</div>
+<h2>{{ site.data.i18n.en.latest }}</h2>
+<ul class="list">{% assign ps = site.posts | where: "lang", "en" %}{% for p in ps limit:5 %}<li><span class="date">{{ p.date | date: "%Y-%m-%d" }}</span><a href="{{ p.url | relative_url }}">{{ p.title }}</a></li>{% endfor %}</ul>
+<p><a href="{{ '/en/articles/' | relative_url }}">{{ site.data.i18n.en.more }} →</a></p>

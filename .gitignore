@@ -1,0 +1,6 @@
+_site/
+.jekyll-cache/
+serve.sh
+.claude/
+vendor/
+_youtube/

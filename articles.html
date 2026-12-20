@@ -1,0 +1,8 @@
+---
+title: 記事
+ref: articles
+permalink: /articles/
+---
+<h1>記事</h1>
+<ul class="list">{% assign ps = site.posts | where: "lang", "ja" %}{% for p in ps %}<li><span class="date">{{ p.date | date: "%Y-%m-%d" }}</span><a href="{{ p.url | relative_url }}">{{ p.title }}</a></li>{% endfor %}</ul>
+<p>長めの記事や動画は <a href="https://cogproject.jp/">cogproject.jp</a> にも載せています。</p>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang }}">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+<meta name="description" content="{{ page.description | default: site.description }}">
+<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+{% if page.ref == "home" %}{% include splash.html %}{% endif %}
+{% assign t = site.data.i18n[page.lang] %}
+{% assign other = 'en' %}{% if page.lang == 'en' %}{% assign other = 'ja' %}{% endif %}
+{% assign alt = site.pages | where: "ref", page.ref | where: "lang", other | first %}
+{% unless alt %}{% assign alt = site.posts | where: "ref", page.ref | where: "lang", other | first %}{% endunless %}
+<header class="top">
+  <a class="logo" onclick="sessionStorage.setItem('sp-replay',1)" href="{{ t.nav[0][1] | relative_url }}">cog<span>project</span></a>
+  <nav>{% for n in t.nav %}<a href="{{ n[1] | relative_url }}"{% if page.url == n[1] %} class="on"{% endif %}>{{ n[0] }}</a>{% endfor %}
+  {% if alt %}<a class="lang" href="{{ alt.url | relative_url }}">{{ t.switch }}</a>{% else %}<a class="lang" href="{% if other == 'en' %}{{ '/en/' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}">{{ t.switch }}</a>{% endif %}</nav>
+</header>
+<main>{{ content }}</main>
+<footer>{% include wave.html %}<p>© {{ site.time | date: "%Y" }} cogproject — {{ t.footer }}</p></footer>
+</body>
+</html>
