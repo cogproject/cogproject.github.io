@@ -1,5 +1,5 @@
 ja:
-  nav: [["ホーム","/"],["実験","/experiments/"],["記事","/articles/"],["プロフィール","/about/"],["Publications","/publications/"]]
+  nav: [["ホーム","/"],["実験","/experiments/"],["記事","/articles/"],["プロフィール","/about/"],["業績","/publications/"]]
   switch: English
   read: 記事を読む
   latest: 新しい記事
