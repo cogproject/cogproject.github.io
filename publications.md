@@ -31,4 +31,4 @@ permalink: /publications/
 
 - （筆頭）Tamura, K., Indurkhya, B., Shinohara, K., Tversky, B., & van Leeuwen, C. "Minimizing Cognitive Load in Map-based Navigation: The Role of Landmarks." In Srinivasan, N., Kar, B. R., & Pandey, J. (Eds.), *Advances in Cognitive Science, Volume 2*, SAGE Publications, 2010.
 
-  地図で道案内を受けるとき、ランドマーク（目印）が認知負荷をどう下げるかを調べた研究。実験はバーチャルリアリティもどきの環境で行った。いま音声AIの相槌や間を測っている背景にある、「手がかりで迷わなくなる」仕組みへの関心の出発点。
+  地図で道案内を受けるとき、ランドマーク（目印）が認知負荷をどう下げるかを調べた研究。いま音声AIの相槌や間を測っている背景にある、「手がかりで迷わなくなる」仕組みへの関心の出発点。

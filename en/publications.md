@@ -31,4 +31,4 @@ Work on dialogue, listening, backchanneling, and spatial cognition, selected for
 
 - Tamura, K., Indurkhya, B., Shinohara, K., Tversky, B., & van Leeuwen, C. "Minimizing Cognitive Load in Map-based Navigation: The Role of Landmarks." In Srinivasan, N., Kar, B. R., & Pandey, J. (Eds.), *Advances in Cognitive Science, Volume 2*, SAGE Publications, 2010.
 
-  How landmarks lower cognitive load during map-based navigation. The experiment used a virtual-reality-like environment. It is where my interest in cues that keep people from getting lost began — the same interest behind measuring backchannels and pauses in voice AI today.
+  How landmarks lower cognitive load during map-based navigation. It is where my interest in cues that keep people from getting lost began — the same interest behind measuring backchannels and pauses in voice AI today.
