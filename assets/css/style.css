@@ -40,3 +40,4 @@ footer{text-align:center;color:var(--sub);font-size:.85rem;padding-bottom:1.5rem
 .links a{display:inline-block;border:1px solid var(--line);background:#fff;border-radius:99px;padding:.2rem .9rem}
 
 .flinks{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;justify-content:center;margin:.4rem 0}.flinks a{color:var(--b);text-decoration:none;font-weight:600}.flinks span{color:var(--sub)}
+.cta{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin:1.2rem 0 .4rem}.btn{display:inline-block;padding:.6rem 1.2rem;border-radius:999px;background:linear-gradient(90deg,var(--a),var(--b));color:#fff;font-weight:700;text-decoration:none}.btn.ghost{background:#fff;color:var(--b);border:1.5px solid var(--b)}.btn:focus-visible{outline:3px solid var(--c);outline-offset:2px}
