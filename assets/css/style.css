@@ -20,9 +20,9 @@ h2{font-size:1.3rem;border-left:5px solid var(--a);padding-left:.6rem;margin-top
 .list{list-style:none;padding:0}.list li{padding:.6rem 0;border-bottom:1px solid var(--line)}.list .date{color:var(--sub);font-size:.85rem;margin-right:.8rem}
 .post h1{line-height:1.4}.post .date{color:var(--sub);margin:0}
 footer{text-align:center;color:var(--sub);font-size:.85rem;padding-bottom:1.5rem}footer .wave{height:50px;opacity:.5}
-#splash{position:fixed;inset:0;z-index:50;background:radial-gradient(circle at 50% 50%,#ffffff 0%,#eaf8f8 60%,#dcefff 100%);cursor:pointer;transition:opacity .8s,transform .8s}
+#splash{position:fixed;inset:0;z-index:50;background:radial-gradient(circle at 50% 50%,#ffffff 0%,#eaf8f8 60%,#dcefff 100%);cursor:pointer;transition:opacity .3s,transform .3s}
 #splash canvas{position:absolute;inset:0;width:100%;height:100%}
-#splash .sp-logo{position:absolute;left:0;right:0;top:calc(50% + 14vh);text-align:center;font-weight:800;font-size:clamp(2rem,7vw,3.6rem);color:var(--ink);opacity:0;transform:translateY(8px);transition:opacity .35s,transform .35s}
+#splash .sp-logo{position:absolute;left:0;right:0;top:calc(50% + 14vh);text-align:center;font-weight:800;font-size:clamp(2rem,7vw,3.6rem);color:var(--ink);opacity:0;transform:translateY(8px);transition:opacity .2s,transform .2s}
 #splash .sp-logo span{background:linear-gradient(90deg,var(--a),var(--b),var(--c));-webkit-background-clip:text;color:transparent}
 #splash .sp-logo small{display:block;font-size:.9rem;font-weight:500;color:var(--sub);letter-spacing:.1em;margin-top:.3rem}
 #splash.show .sp-logo{opacity:1;transform:none}
