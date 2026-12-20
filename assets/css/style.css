@@ -41,3 +41,19 @@ footer{text-align:center;color:var(--sub);font-size:.85rem;padding-bottom:1.5rem
 
 .flinks{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;justify-content:center;margin:.4rem 0}.flinks a{color:var(--b);text-decoration:none;font-weight:600}.flinks span{color:var(--sub)}
 .cta{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin:1.2rem 0 .4rem}.btn{display:inline-block;padding:.6rem 1.2rem;border-radius:999px;background:linear-gradient(90deg,var(--a),var(--b));color:#fff;font-weight:700;text-decoration:none}.btn.ghost{background:#fff;color:var(--b);border:1.5px solid var(--b)}.btn:focus-visible{outline:3px solid var(--c);outline-offset:2px}
+
+/* sidebar menu演出 */
+body{background:linear-gradient(135deg,#fdf2f7,#eef6ff 55%,#e9fbf5)}
+.top{flex-direction:column;align-items:stretch;justify-content:flex-start;gap:1rem;padding:1.4rem 1rem}
+.top nav{flex-direction:column;gap:.25rem}
+.top nav a{position:relative;padding:.45rem .8rem;border-radius:999px;transition:background .25s,color .25s,transform .25s}
+.top nav a:hover{background:#e3f4fb;color:var(--b);text-decoration:none;transform:translateX(3px)}
+.top nav a.on{background:linear-gradient(90deg,#d9f3fb,#fde7f1);color:var(--b)}
+.top nav a.on::before{content:"";position:absolute;left:-.55rem;top:20%;height:60%;width:4px;border-radius:4px;background:linear-gradient(var(--a),#b388ff)}
+.top nav .lang{align-self:flex-start;margin-top:.6rem}
+@media(min-width:900px){
+ .top{position:fixed;left:0;top:0;bottom:0;width:210px;border-bottom:0;border-right:1px solid var(--line)}
+ main,footer{margin-left:210px}
+ main{max-width:900px}
+}
+@media(max-width:899px){.top{position:sticky}}
